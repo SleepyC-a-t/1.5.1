@@ -1,0 +1,314 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --info: #66C0F4;
+  --error: #E74C3C;
+  --accent: #1B2838;
+  --accent-hover: #2a3e57;
+  --border: #3C3F47;
+  --primary: #000000;
+  --success: #5CBB5F;
+  --surface: #2A475E;
+  --warning: #F9A602;
+  --secondary: #171A21;
+  --text-muted: #828282;
+  --background: #20232A;
+  --text-primary: #FFFFFF;
+  --text-secondary: #C7D5E0;
+}
+
+body{
+    width: 100dvw;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    width: 100%;
+    height: 12dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--accent);
+}
+
+nav{
+    width: 100%;
+    height: 10dvh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background: linear-gradient(to top, var(--surface), var(--accent));
+}
+
+main{
+    width: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
+    background: var(--surface);
+    padding: 1rem;
+}
+
+footer{
+    width: 100%;
+    height: 10dvh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to top, var(--accent), var(--surface));
+}
+
+h1{
+    font: italic bold 3rem "Fira Sans", serif;
+    color: #55636e;
+}
+
+h2{
+    font: italic bold 2rem "Fira Sans", serif;
+}
+
+p{
+    font: italic bold 1.5rem "Fira Sans", serif;  
+}
+
+a{
+    text-decoration: none;
+    color: #55636e;
+    background: var(--accent);
+    border-radius: 1rem;
+    padding: 0.5rem;
+    box-shadow: 5px 5px 10px var(--secondary);
+}
+
+a:hover{
+    background: var(--accent-hover);
+}
+
+button{
+    font: italic bold 1.5rem "Fira Sans", serif; 
+    background: #4e719b;
+    padding: 0.2rem;
+
+
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.buttons > :last-child{
+    background: rgb(58, 145, 58);
+}
+
+.buttons > :first-child{
+    background-color: rgb(173, 41, 41);
+}
+
+input{
+    background: #1B2838;
+    color: #4e719b;
+    font: italic bold 1rem "Fira Sans", serif;
+}
+
+.calc_area{
+    width: 38dvw;
+    height: 65dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 5px 5px 10px var(--secondary);
+    gap: 1dvh;
+    background: #869db8;
+}
+
+.upper{
+    width: 35dvw;
+    height: 20dvh;
+    box-shadow: 5px 5px 10px var(--secondary);
+}
+
+.calcs{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.answer{
+    width: auto;
+    height: 12dvh;
+    display: flex;
+    flex-direction: row;
+}
+.history{
+    width: 35dvw;
+    height: 8dvh;
+    display: flex;
+    flex-direction: row;
+    gap: 0.2rem;
+}
+
+.history > p{
+    font: italic bold 1rem "Fira Sans", serif;
+}
+
+.lower{
+    width: 35dvw;
+    height: 39dvh;
+    display: grid;
+    grid-template-areas: 
+    ". . . back del"
+    "aa bb cc dd ee"
+    "ff gg hh ii jj"
+    "kk ll mm nn oo"
+    "pp qq rr ss tt"
+    ;
+    justify-content: center;
+    gap: 1.25dvw;
+}
+
+.lower > button{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 5px 10px var(--secondary);
+    width: 6dvw;
+    height: 5.25dvh;
+    cursor: pointer;
+    padding: 0;
+    background: var(--surface);
+    border: 1px solid var(--accent-hover);
+}
+
+.parenthesis > button{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 5px 10px var(--secondary);
+    width: 3dvw;
+    height: 5.25dvh;
+    cursor: pointer;
+    padding: 0;
+    background: var(--surface);
+    border: 1px solid var(--accent-hover);
+}
+
+.lower > button:hover{
+    background: var(--accent-hover);
+}
+
+.parenthesis > button:hover{
+    background: var(--accent-hover);
+}
+
+.remove{
+    grid-area: back;
+}
+
+.clear{
+    grid-area: del;
+}
+
+.rootof{
+    grid-area: aa;
+}
+
+.seven{
+    grid-area: bb;
+}
+
+.eight{
+    grid-area: cc;
+}
+
+.nine{
+    grid-area: dd;
+}
+
+.divided{
+    grid-area: ee;
+}
+
+.pi{
+    grid-area: ff;
+}
+
+.four{
+    grid-area: gg;
+}
+
+.five{
+    grid-area: hh;
+}
+
+.six{
+    grid-area: ii;
+}
+
+.multi{
+    grid-area: jj;
+    font: italic bold 1.5rem "Fira Sans", serif;
+}
+
+.powerof{
+    grid-area: kk;
+}
+
+.one{
+    grid-area: ll;
+}
+
+.two{
+    grid-area: mm;
+}
+
+.three{
+    grid-area: nn;
+}
+
+.minus{
+    grid-area: oo;
+}
+
+.parenthesis{
+    grid-area: pp;
+    gap: 25%;
+    display: flex;
+    flex-direction: row;
+}
+
+.dot{
+    grid-area: qq;
+}
+
+.zero{
+    grid-area: rr;
+}
+
+.equal{
+    grid-area: ss;
+}
+
+.addition{
+    grid-area: tt;
+}
