@@ -14,6 +14,7 @@
   --success: #5CBB5F;
   --surface: #2A475E;
   --warning: #F9A602;
+  --warning-hover: #c28409;
   --secondary: #171A21;
   --text-muted: #828282;
   --background: #20232A;
@@ -195,7 +196,7 @@ input{
     height: 5.25dvh;
     cursor: pointer;
     padding: 0;
-    background: var(--surface);
+    
     border: 1px solid var(--accent-hover);
 }
 
@@ -209,7 +210,7 @@ input{
     height: 5.25dvh;
     cursor: pointer;
     padding: 0;
-    background: var(--surface);
+    
     border: 1px solid var(--accent-hover);
 }
 
@@ -223,10 +224,12 @@ input{
 
 .remove{
     grid-area: back;
+    background: var(--warning);
 }
 
 .clear{
     grid-area: del;
+    background: var(--error);
 }
 
 .rootof{
@@ -307,6 +310,7 @@ input{
 
 .equal{
     grid-area: ss;
+    background: var(--success);
 }
 
 .addition{
