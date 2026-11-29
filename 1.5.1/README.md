@@ -14,7 +14,7 @@ This assignment is complete. It features 2 buttons and an input area. When the u
 
 ## 1.5.3-1.5.6 and 1.5.8
 
-These assignments are currently incomplete, as I had to focus my efforts on making the calculator function accordingly. I could complete them for you if you wish that I also hand them in. Otherwise, they may stay complete. 
+These assignments are currently incomplete, as I had to focus my efforts on making the calculator function accordingly. I could complete them for you if you wish that I also hand them in. Otherwise, they may stay incomplete. 
 
 ## 1.5.7
 
@@ -89,7 +89,7 @@ When an error is detected in the try segment, Invalid operation is being printed
 
 # AI version
 
-I used AI to fix smaller spelling mistakes and to restructure the text itself to be more easly readable. 
+I used AI to fix smaller spelling mistakes and to restructure the text itself to be more easily readable. 
 
 # 1.5.x
 
