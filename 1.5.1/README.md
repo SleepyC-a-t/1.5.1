@@ -89,7 +89,15 @@ When an error is detected in the try segment, Invalid operation is being printed
 
 # AI version (ignore)
 
-I used AI to fix smaller spelling mistakes and to restructure the text itself to be more easily readable. 
+I used AI to fix smaller spelling mistakes and to restructure the text itself to be more easily readable. If you want the original version of the css, remove the comment from these:
+/*.lower > button:hover {
+    background: var(--accent-hover);
+}
+
+.parenthesis > button:hover {
+    background: var(--accent-hover);
+} */
+And remove the lines at the bottom that are stated to be AI generated to make it look better.
 
 # 1.5.x
 
