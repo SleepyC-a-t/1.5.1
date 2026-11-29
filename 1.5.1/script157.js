@@ -96,6 +96,21 @@ function calcSum(){
         }
     }
 
+    //try{
+    //    let result = eval(expression);
+
+    //    let newElement = document.createElement("p");
+    //    newElement.textContent = "=" + result;
+
+    //    answer.appendChild(newElement);
+
+
+    //    for(let y = 0; y < values.length; y++){
+    //        let newHistory = document.createElement("p");
+    //        newHistory.textContent = values[y];
+    //        history.appendChild(newHistory);
+    //    }
+
     try{
         let result = eval(expression);
 
@@ -103,15 +118,18 @@ function calcSum(){
         newElement.textContent = "=" + result;
 
         answer.appendChild(newElement);
+        values.push(newElement.textContent);
 
-
+        let historyToAdd = "";
         for(let y = 0; y < values.length; y++){
-            let newHistory = document.createElement("p");
-            newHistory.textContent = values[y];
-            history.appendChild(newHistory);
+            historyToAdd += values[y];
         }
-
+        let newHistory = document.createElement("p");
+        newHistory.textContent = historyToAdd + ",";
+        history.appendChild(newHistory);
     }
+
+    
     catch(error){
         console.log("Invalid operation");
         let newElement = document.createElement("p");

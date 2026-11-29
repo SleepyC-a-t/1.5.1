@@ -214,14 +214,6 @@ input{
     border: 1px solid var(--accent-hover);
 }
 
-.lower > button:hover{
-    background: var(--accent-hover);
-}
-
-.parenthesis > button:hover{
-    background: var(--accent-hover);
-}
-
 .remove{
     grid-area: back;
     background: var(--warning);
@@ -315,4 +307,239 @@ input{
 
 .addition{
     grid-area: tt;
+}
+
+
+/* Calculator body */
+
+.calc_area {
+    width: min(100%, 560px);
+    height: auto;
+    padding: 1.5rem;
+    gap: 1.25rem;
+
+    background: linear-gradient(
+        145deg,
+        #344c65,
+        #1b2838
+    );
+
+    border: 1px solid #4e6075;
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 35px #00000040,
+        inset 0 1px 0 #ffffff15;
+
+    font-family: "Fira Sans", sans-serif;
+    color: var(--text-primary);
+}
+
+
+/* Display */
+
+.upper {
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    overflow: hidden;
+
+    background: #111b27;
+    border: 1px solid #40566b;
+    border-radius: 12px;
+
+    box-shadow: inset 0 3px 8px #00000050;
+}
+
+.answer {
+    width: 100%;
+    height: 85px;
+    padding: 1rem;
+
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.calcs {
+    width: 100%;
+    justify-content: flex-end;
+    white-space: nowrap;
+    overflow-x: auto;
+    list-style: none;
+}
+
+.calcs p {
+    font: 500 1.8rem "Fira Sans", sans-serif;
+    color: var(--text-primary);
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* History */
+
+.upper > .history {
+    width: 100%;
+    height: auto;
+    padding: 0.75rem 1rem;
+
+    flex-direction: column;
+    gap: 0.4rem;
+
+    border-top: 1px solid #344354;
+}
+
+.upper > .history > p {
+    font: 600 0.75rem "Fira Sans", sans-serif;
+    color: #8197ac;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+#history {
+    width: 100%;
+    height: 55px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #40566b transparent;
+    list-style: none;
+}
+
+#history p {
+    font: 400 0.9rem "Fira Sans", sans-serif;
+    color: #adbed0;
+}
+
+
+/* Button grid */
+
+.lower {
+    width: 100%;
+    height: auto;
+
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-rows: repeat(5, 52px);
+
+    gap: 0.65rem;
+}
+
+
+/* General button appearance */
+
+.lower > button,
+.parenthesis > button {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+
+    background: linear-gradient(
+        to bottom,
+        #597b9e,
+        #3e5a78
+    );
+
+    color: var(--text-primary);
+    border: 1px solid #ffffff20;
+    border-radius: 8px;
+
+    box-shadow:
+        0 3px 0 #101b29,
+        inset 0 1px 0 #ffffff15;
+
+    transition:
+        transform 0.1s ease,
+        filter 0.15s ease,
+        box-shadow 0.1s ease;
+}
+
+.lower button p {
+    font: 500 1.25rem "Fira Sans", sans-serif;
+}
+
+
+/* Mathematical operators */
+
+.lower > .rootof,
+.lower > .pi,
+.lower > .powerof,
+.lower > .divided,
+.lower > .multi,
+.lower > .minus,
+.lower > .addition,
+.parenthesis > button {
+    background: linear-gradient(
+        to bottom,
+        #46617d,
+        #304359
+    );
+}
+
+
+/* Special buttons */
+
+.lower > .equal {
+    background: linear-gradient(
+        to bottom,
+        #66bb78,
+        #35804b
+    );
+}
+
+.lower > .clear {
+    background: linear-gradient(
+        to bottom,
+        #c85d60,
+        #963b45
+    );
+}
+
+.lower > .remove {
+    background: linear-gradient(
+        to bottom,
+        #d9a14c,
+        #a06b26
+    );
+}
+
+/* Used AI for this last part of the css, as it is quite annoying to fix manually */
+
+/* Parenthesis buttons */
+
+.parenthesis {
+    display: flex;
+    gap: 5px;
+    min-width: 0;
+}
+
+.parenthesis > button {
+    flex: 1;
+}
+
+/* Hover animation */
+
+.lower > button:hover,
+.parenthesis > button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 0 #101b29,
+        inset 0 1px 0 #ffffff20;
+}
+
+
+/* Clicking animation */
+
+.lower > button:active,
+.parenthesis > button:active {
+    transform: translateY(3px);
+    filter: brightness(0.85);
+
+    box-shadow:
+        0 0 0 #101b29,
+        inset 0 2px 4px #00000030;
 }
