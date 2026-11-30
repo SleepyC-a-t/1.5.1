@@ -403,6 +403,8 @@ input{
     background: var(--accent-hover);
 } */
 
+/* Used AI for this last part of the css, as it is quite annoying to fix manually */
+
 #history {
     width: 100%;
     height: 55px;
@@ -512,8 +514,6 @@ input{
         #a06b26
     );
 }
-
-/* Used AI for this last part of the css, as it is quite annoying to fix manually */
 
 /* Parenthesis buttons */
 
